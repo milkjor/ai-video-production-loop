@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 视频生产与试片复盘"
+  short_description: "从参考拉片到分镜试拍、局部返修和成片复盘的八模块工作流"
+  default_prompt: "使用 $ai-video-production-loop 制定视频制作方案，输出分镜表和最难镜头的试片验收单。"
